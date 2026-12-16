@@ -456,6 +456,13 @@
       "datasource": "git-refs"
     },
     {
+      "kind": "tool",
+      "ref": "github:lucasew/ci-status",
+      "depName": "lucasew/ci-status",
+      "currentValue": "0.3.0",
+      "datasource": "github-releases"
+    },
+    {
       "kind": "source",
       "ref": "github:mitchellh/tree-sitter-proto",
       "depName": "mitchellh/tree-sitter-proto",
@@ -1679,6 +1686,13 @@
     },
     {
       "kind": "tool",
+      "ref": "mise:go:golang.org/x/vuln/cmd/govulncheck",
+      "depName": "",
+      "currentValue": "1.11.0",
+      "datasource": ""
+    },
+    {
+      "kind": "tool",
       "ref": "registry:biome",
       "depName": "biomejs/biome",
       "currentValue": "2.6.11",
@@ -1687,10 +1701,31 @@
     },
     {
       "kind": "tool",
+      "ref": "registry:mise",
+      "depName": "jdx/mise",
+      "currentValue": "2026.12.9",
+      "datasource": "github-releases"
+    },
+    {
+      "kind": "tool",
       "ref": "registry:nodejs",
       "depName": "",
       "currentValue": "v26.15.0",
       "datasource": ""
+    },
+    {
+      "kind": "tool",
+      "ref": "registry:patlint",
+      "depName": "lewtec/patlint",
+      "currentValue": "0.0.1",
+      "datasource": "github-releases"
+    },
+    {
+      "kind": "tool",
+      "ref": "registry:resvg",
+      "depName": "linebender/resvg",
+      "currentValue": "0.51.0",
+      "datasource": "github-releases"
     },
     {
       "kind": "tool",
