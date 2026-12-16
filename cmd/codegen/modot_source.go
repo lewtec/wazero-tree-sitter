@@ -7,14 +7,14 @@ import (
 	"strings"
 )
 
-// tree-sitter core is placed by core:place at third-party/tree-sitter.
+// tree-sitter core is placed by modot at third-party/tree-sitter.
 func resolveTreeSitterPath() (string, error) {
 	if p := strings.TrimSpace(os.Getenv("TREE_SITTER_PATH")); p != "" {
 		return checkTreeSitter(p)
 	}
 	marker, err := findUp(filepath.Join("third-party", "tree-sitter", "lib", "src", "lib.c"))
 	if err != nil {
-		return "", fmt.Errorf("placed tree-sitter core: %w (run: workspaced codebase apply)", err)
+		return "", fmt.Errorf("placed tree-sitter core: %w (run: modot codebase apply)", err)
 	}
 	return checkTreeSitter(filepath.Dir(filepath.Dir(filepath.Dir(marker))))
 }

@@ -1,9 +1,7 @@
-package workspaced
+package modot
 
 // Grammars match leaven-tree-sitter. Uncommented #grammar entries are live.
 // Then: mise run grammars:lock && mise run grammars:sync && mise run codegen
-//
-// Pinned to workspaced 0.14.3, the same release leaven-tree-sitter uses.
 
 #grammar: fortran: {
 	from: "github:stadelmanma/tree-sitter-fortran"
@@ -829,6 +827,8 @@ package workspaced
 #grammar: tmux: {
 	from: "github:Freed-Wu/tree-sitter-tmux"
 	repo: "tree-sitter-tmux"
+	// Upstream ships grammar.js only (no generated src/parser.c); skip placement.
+	paths: []
 }
 
 #grammar: toml: {
@@ -947,7 +947,8 @@ package workspaced
 
 #grammar: [string]: {
 	from:    string
-	version: string | *"HEAD"
+	// Empty version follows the branch and digest recorded in modot.lock.json.
+	version: string | *""
 	paths:   [...string] | *["src"]
 	// Dest basename under third-party/ (usually tree-sitter-<key>).
 	repo: string
@@ -960,47 +961,35 @@ package workspaced
 // Core C library. Placed next to the grammars; emcc reads that tree.
 #tree_sitter: {
 	from:    "github:tree-sitter/tree-sitter"
-	version: "HEAD"
 	repo:    "tree-sitter"
 	paths: ["lib/src", "lib/include"]
 }
 
-workspaced: {
-	inputs: {
-		tree_sitter: {
-			from:    #tree_sitter.from
-			version: #tree_sitter.version
-		}
-		for name, g in #grammar {
-			"grammar_\(name)": {
-				from:    g.from
-				version: g.version
-			}
+inputs: {
+	tree_sitter: {
+		from: #tree_sitter.from
+	}
+	for name, g in #grammar {
+		"grammar_\(name)": {
+			from:    g.from
+			version: g.version
 		}
 	}
-	modules: {
-		tree_sitter: {
-			from: "core:place"
-			config: {
-				ignore_missing: true
-				items: {
-					for p in #tree_sitter.paths {
-						"third-party/\(#tree_sitter.repo)/\(p)": "tree_sitter:\(p)"
-					}
-				}
-			}
+}
+
+// Place tree-sitter core and enabled grammars under third-party/ for codegen.
+file: codebase: {
+	for p in #tree_sitter.paths {
+		"third-party/\(#tree_sitter.repo)/\(p)": {
+			type:   "place"
+			source: "tree_sitter:\(p)"
 		}
-		for name, g in #grammar {
-			"grammar_\(name)": {
-				from: "core:place"
-				config: {
-					ignore_missing: true
-					items: {
-						for p in g.paths {
-							"third-party/\(g.repo)/\(p)": "grammar_\(name):\(p)"
-						}
-					}
-				}
+	}
+	for name, g in #grammar {
+		for p in g.paths {
+			"third-party/\(g.repo)/\(p)": {
+				type:   "place"
+				source: "grammar_\(name):\(p)"
 			}
 		}
 	}
