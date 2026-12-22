@@ -8,8 +8,8 @@ on:
   push:
     branches: [main]
     paths:
-      - workspaced.cue
-      - workspaced.lock.json
+      - modot.cue
+      - modot.lock.json
       - go.mod
       - go.sum
       - cmd/codegen/**
@@ -42,7 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           for i in 1 2 3 4 5; do
-            if workspaced mod lock; then
+            if modot mod lock; then
               exit 0
             fi
             echo "mod lock failed, retry ${i}" >&2
@@ -58,9 +58,9 @@ jobs:
           set -euo pipefail
           # apply may pin host lazy tools into the lock. Keep the source pins
           # from `mod lock` and drop that extra tool noise.
-          cp workspaced.lock.json /tmp/workspaced.lock.json
-          workspaced codebase apply
-          cp /tmp/workspaced.lock.json workspaced.lock.json
+          cp modot.lock.json /tmp/modot.lock.json
+          modot codebase apply
+          cp /tmp/modot.lock.json modot.lock.json
 
       - name: Compile wasm
         continue-on-error: true
@@ -81,7 +81,7 @@ jobs:
           commit-message: "chore: update grammars and wasm"
           title: "Update grammars and wasm"
           body: |
-            Refreshes live `#grammar` pins in `workspaced.lock.json`, places the C
+            Refreshes live `#grammar` pins in `modot.lock.json`, places the C
             sources, and recompiles each `grammar.wasm`.
 
             Click **Approve workflows to run** so Test runs on this PR.
