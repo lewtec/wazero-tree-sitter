@@ -1195,7 +1195,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-starlark",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-starlark",
       "currentValue": "master",
-      "currentDigest": "a453dbf3ba433db0e5ec621a38a7e59d72e4dc69",
+      "currentDigest": "5654e4512e83f3a3f7dfab3de80715c1e2eea4a4",
       "datasource": "git-refs"
     },
     {
