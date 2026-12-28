@@ -1384,7 +1384,7 @@
       "depName": "tree-sitter/tree-sitter-c",
       "packageName": "https://github.com/tree-sitter/tree-sitter-c",
       "currentValue": "master",
-      "currentDigest": "b780e47fc780ddc8da13afa35a3f4ed5c157823d",
+      "currentDigest": "d15369af3cb6031badc69eb02c809f5894bd6234",
       "datasource": "git-refs"
     },
     {
