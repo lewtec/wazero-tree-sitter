@@ -1348,7 +1348,7 @@
       "depName": "tree-sitter-perl/tree-sitter-perl",
       "packageName": "https://github.com/tree-sitter-perl/tree-sitter-perl",
       "currentValue": "master",
-      "currentDigest": "f678e356280566100e7eed21716d6f59abdf96b7",
+      "currentDigest": "5298c166808f680500070244d50df47c7d6144da",
       "datasource": "git-refs"
     },
     {
