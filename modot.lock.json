@@ -979,7 +979,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-meson",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-meson",
       "currentValue": "master",
-      "currentDigest": "aa8d472034956f94f51f2ef2cbfec4cc07efbfde",
+      "currentDigest": "3c4304db4aca0498c5c6e238b5e1c0050bd986da",
       "datasource": "git-refs"
     },
     {
