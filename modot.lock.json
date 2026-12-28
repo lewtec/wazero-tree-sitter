@@ -452,7 +452,7 @@
       "depName": "latex-lsp/tree-sitter-latex",
       "packageName": "https://github.com/latex-lsp/tree-sitter-latex",
       "currentValue": "master",
-      "currentDigest": "fa8df448fc2c0192a8c2f8cfc97de53cb2b4ecb9",
+      "currentDigest": "1d8222213289185a99ca1098c4cd67742e4d71e6",
       "datasource": "git-refs"
     },
     {
