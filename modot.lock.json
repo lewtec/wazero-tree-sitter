@@ -1168,7 +1168,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-smali",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-smali",
       "currentValue": "master",
-      "currentDigest": "fdfa6a1febc43c7467aa7e937b87b607956f2346",
+      "currentDigest": "cdf4fd71a6e24cc1da5b1061420f2489fc9e8ff3",
       "datasource": "git-refs"
     },
     {
