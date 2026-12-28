@@ -416,7 +416,7 @@
       "depName": "ionide/tree-sitter-fsharp",
       "packageName": "https://github.com/ionide/tree-sitter-fsharp",
       "currentValue": "main",
-      "currentDigest": "aefd0c8741bdf3aeb827a228aa4a996a6536697e",
+      "currentDigest": "2e040feeae1044d9b763b592d83f829de5b4ec82",
       "datasource": "git-refs"
     },
     {
