@@ -567,7 +567,7 @@
       "depName": "rescript-lang/tree-sitter-rescript",
       "packageName": "https://github.com/rescript-lang/tree-sitter-rescript",
       "currentValue": "main",
-      "currentDigest": "90643a6302057b969c51e1bf235b8ecf1da49232",
+      "currentDigest": "d23cd687d509a5f8adeda8207bae71f704da7c5b",
       "datasource": "git-refs"
     },
     {
