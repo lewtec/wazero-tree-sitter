@@ -799,7 +799,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-gitattributes",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-gitattributes",
       "currentValue": "master",
-      "currentDigest": "1b7af09d45b579f9f288453b95ad555f1f431645",
+      "currentDigest": "8aa2846322d8d4f0711156418a51edcb149ff66a",
       "datasource": "git-refs"
     },
     {
