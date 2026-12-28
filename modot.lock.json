@@ -745,7 +745,7 @@
       "depName": "tree-sitter-grammars/tree-sitter-cuda",
       "packageName": "https://github.com/tree-sitter-grammars/tree-sitter-cuda",
       "currentValue": "master",
-      "currentDigest": "d58080a327756e4d1d16ec329ba7cb2048f6c6cd",
+      "currentDigest": "6f98196b87558ca047c8242a60e4eb1edfadd045",
       "datasource": "git-refs"
     },
     {
