@@ -310,7 +310,7 @@
       "depName": "crystal-lang-tools/tree-sitter-crystal",
       "packageName": "https://github.com/crystal-lang-tools/tree-sitter-crystal",
       "currentValue": "main",
-      "currentDigest": "50ca9e6fcfb16a2cbcad59203cfd8ad650e25c49",
+      "currentDigest": "df4a68b4e9844c855ba49e2ba2caac63abfd95ad",
       "datasource": "git-refs"
     },
     {
